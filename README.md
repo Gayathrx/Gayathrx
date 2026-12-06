@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Gayathri 👋
 
-<!--
-**Gayathrx/Gayathrx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Designer and developer building accessible, human-centered digital products for social good.
 
-Here are some ideas to get you started:
+## 🌱 What I'm working on right now
+- Building my personal portfolio website
+- Learning web fundamentals: HTML, CSS and JavaScript
+- Exploring UI/UX design in Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools and tech
+
+**Learning now:** HTML · CSS · JavaScript · Git & GitHub
+**Next up:** React · TypeScript · Node.js
+**Design:** Figma · UX principles · Accessibility
+
+## 🎯 What I care about
+Technology that makes everyday life easier and advanced for people: accessible design, education, health access and community tools.
+
+*Building for the present, one commit at a time.* ✨
